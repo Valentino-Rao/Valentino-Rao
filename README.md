@@ -21,7 +21,7 @@ schematic, layout, CNC-milled PCBs, SMD/THT assembly and bench testing.
 
 ## Projects
 
-### 3-band equalizer · [`Tecnicas_2/…/ecualizador`](https://github.com/Valentino-Rao/Tecnicas_2/tree/main/practico/tps/ecualizador)
+### 3-band equalizer · [`tecnicas-digitales-2/…/ecualizador`](https://github.com/Valentino-Rao/tecnicas-digitales-2/tree/main/practico/tps/ecualizador)
 
 <p>
   <img src="assets/ecualizador_placa.png" width="49%">
@@ -46,7 +46,7 @@ traffic demand and the backup battery in the background, and switches by itself 
 night flashing, rush hour and fault modes. A Python script on the PC reads the telemetry over UART, shows it
 live and logs it to CSV. Team G11.
 
-### Single-cycle ARM processor · [`Tecnicas_2/…/tp8`](https://github.com/Valentino-Rao/Tecnicas_2/tree/main/practico/tps/tp8)
+### Single-cycle ARM processor · [`tecnicas-digitales-2/…/tp8`](https://github.com/Valentino-Rao/tecnicas-digitales-2/tree/main/practico/tps/tp8)
 
 SystemVerilog single-cycle ARM extended with `CMP`, a barrel shifter, `EOR` and `LDRB`, with testbenches.
 
@@ -57,12 +57,12 @@ these courses next can use it. In Spanish. The rest of the courses are on their 
 
 | Course | Repo |
 | :--- | :--- |
-| Técnicas Digitales II | [`Tecnicas_2`](https://github.com/Valentino-Rao/Tecnicas_2) |
-| Electrónica Aplicada II | — |
-| Medidas Electrónicas I | — |
-| Teoría de los Circuitos II | — |
-| Sistemas de Comunicaciones | — |
-| Máquinas e Instalaciones Eléctricas | — |
+| Técnicas Digitales II | [`tecnicas-digitales-2`](https://github.com/Valentino-Rao/tecnicas-digitales-2) |
+| Electrónica Aplicada II | [`electronica-aplicada-2`](https://github.com/Valentino-Rao/electronica-aplicada-2) |
+| Medidas Electrónicas I | [`medidas-electronicas-1`](https://github.com/Valentino-Rao/medidas-electronicas-1) |
+| Teoría de los Circuitos II | [`teoria-de-los-circuitos-2`](https://github.com/Valentino-Rao/teoria-de-los-circuitos-2) |
+| Sistemas de Comunicaciones | [`sistemas-de-comunicaciones`](https://github.com/Valentino-Rao/sistemas-de-comunicaciones) |
+| Máquinas e Instalaciones Eléctricas | [`maquinas-e-instalaciones-electricas`](https://github.com/Valentino-Rao/maquinas-e-instalaciones-electricas) |
 | Seguridad, Higiene y Medio Ambiente | [`seguridad-higiene-y-medio-ambiente`](https://github.com/Valentino-Rao/seguridad-higiene-y-medio-ambiente) |
 
 ## Tools
