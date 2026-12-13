@@ -63,7 +63,7 @@ these courses next can use it. In Spanish. The rest of the courses are on their 
 | Teoría de los Circuitos II | — |
 | Sistemas de Comunicaciones | — |
 | Máquinas e Instalaciones Eléctricas | — |
-| Seguridad, Higiene y Medio Ambiente | — |
+| Seguridad, Higiene y Medio Ambiente | [`seguridad-higiene-y-medio-ambiente`](https://github.com/Valentino-Rao/seguridad-higiene-y-medio-ambiente) |
 
 ## Tools
 
