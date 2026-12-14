@@ -39,7 +39,7 @@ Board and simulations in [`electronica-aplicada-2`](https://github.com/Valentino
 firmware in [`tecnicas-digitales-2`](https://github.com/Valentino-Rao/tecnicas-digitales-2/tree/main/practico/tps/ecualizador/firmware).
 Final project for *Electrónica Aplicada II* and *Técnicas Digitales II*.
 
-### Traffic light controller · Hackathon 2026
+### Traffic light controller · Hackathon 2026 · [`hackaton-2026-central-semaforica`](https://github.com/Valentino-Rao/hackaton-2026-central-semaforica)
 
 <p>
   <img src="assets/hackaton_protoboard.jpg" width="38%">
@@ -53,12 +53,17 @@ live and logs it to CSV. Team G11.
 
 ### Single-cycle ARM processor · [`tecnicas-digitales-2/…/tp8`](https://github.com/Valentino-Rao/tecnicas-digitales-2/tree/main/practico/tps/tp8)
 
+<p>
+  <img src="assets/tp8_datapath.png" width="49%">
+  <img src="assets/tp8_simulacion.png" width="49%">
+</p>
+
 SystemVerilog single-cycle ARM extended with `CMP`, a barrel shifter, `EOR` and `LDRB`, with testbenches.
 
 ## Coursework
 
 Everything from my 4th year (notes, assignments, lab reports, past exams), public so whoever takes
-these courses next can use it. In Spanish. The rest of the courses are on their way.
+these courses next can use it. In Spanish.
 
 | Course | Repo |
 | :--- | :--- |
