@@ -21,17 +21,22 @@ schematic, layout, CNC-milled PCBs, SMD/THT assembly and bench testing.
 
 ## Projects
 
-### 3-band equalizer · [`tecnicas-digitales-2/…/ecualizador`](https://github.com/Valentino-Rao/tecnicas-digitales-2/tree/main/practico/tps/ecualizador)
+### 3-band equalizer · [`electronica-aplicada-2/…/ecualizador`](https://github.com/Valentino-Rao/electronica-aplicada-2/tree/main/practico/tps/ecualizador)
 
 <p>
-  <img src="assets/ecualizador_placa.png" width="49%">
-  <img src="assets/ecualizador_bode.png" width="49%">
+  <img src="assets/ecualizador_render_perspectiva.png" width="49%">
+  <img src="assets/ecualizador_render_arriba.png" width="49%">
+</p>
+<p align="center">
+  <img src="assets/ecualizador_bode.png" width="60%">
 </p>
 
 Analog 3-band equalizer on ±15 V (about ±15 dB per band), with a Blue Pill that reads the envelope of each band
 and draws it as bars on an OLED, with peak hold and clipping detection. The firmware runs FreeRTOS directly on
 registers, no HAL: one ADC burst by DMA every 20 ms, UART telemetry by DMA, the clip comparator on an interrupt.
 Double-sided board in KiCad, simulated in LTspice before building it.
+Board and simulations in [`electronica-aplicada-2`](https://github.com/Valentino-Rao/electronica-aplicada-2/tree/main/practico/tps/ecualizador),
+firmware in [`tecnicas-digitales-2`](https://github.com/Valentino-Rao/tecnicas-digitales-2/tree/main/practico/tps/ecualizador/firmware).
 Final project for *Electrónica Aplicada II* and *Técnicas Digitales II*.
 
 ### Traffic light controller · Hackathon 2026
